@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loop</title>
+</head>
+<body>
+    <FORM name="myform" method="post">
+<P> 
+<select name="OptionList" size="2">
+       <option Value=1>Mango>
+       <option Value=2>Banana>
+</select> <BR>
+<!-- <INPUT TYPE="toggleButton" name="fruits" type="reset" value=1 onclick ="updateList(this.value)"> 
+      -->
+     <input type="radio" name="vehicles" checked = "true" value="1" onclick="resetoptionList(this.value)">Fruits</input>
+     <input type="radio" name="vehicles" value="2" onclick="resetoptionList(this.value)"> Vegetables</input>  
+     <input type="submit" value="Submit" type="submit" />
+     <input type="submit" value="Reset" type="reset" /> 
+
+</P>
+</FORM>
+
+<script language="Javascript" type="text/javascript">
+    function resetoptionList(ElementValue){
+        with (document.forms.myform )
+        {
+        if (ElementValue == "Fruits")
+            {
+                toggleButton.value="Vegetables"
+                OptionList [0].text = "Mango"
+                 OptionList [0].value = 1
+                OptionList [1].text = "Banana"
+                OptionList [1].value = 2
+            }
+        if (ElementValue == "Vegetables")
+                {toggleButton.value="Fruits"
+                OptionList [0].text = Potato
+                OptionList [0].value = 1
+                OptionList [1].text = "Cabbage"
+                OptionList [1].value = 2
+                 }
+                }
+            }
+
+
+</script>
+    </body>
+    </html>
+                

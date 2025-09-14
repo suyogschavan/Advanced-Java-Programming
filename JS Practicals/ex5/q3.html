@@ -1,0 +1,33 @@
+
+<!-- 3.uppercase to lowercase and vice versa -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suyog Chavan</title>
+</head>
+<body>
+    <script>
+
+        str = 'Hi, My name is Suyog';
+        res = '';
+
+        for (var i = 0; i < str.length; ++i) {
+            c = str[i];
+        if (c == c.toUpperCase()) {
+            res += c.toLowerCase();
+        } else if (c == c.toLowerCase()) {
+            res += c.toUpperCase();
+        } else {
+            res += c;
+        }
+        }
+
+        alert(str)
+        document.write(res)
+        </script>
+</body>
+</html>

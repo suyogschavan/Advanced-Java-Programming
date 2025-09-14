@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suyog Chavan</title>
+</head>
+<body>
+
+    <form action="">
+        <input type="checkbox" id="myCheck" onclick="myFunction()">
+        <input type="label" value="CheckBox" id="check">
+    </form>
+
+<!-- 
+    <button id="btn">Get Selected Colors</button> -->
+    <script>
+
+        function myFunction() {
+
+            var x = document.getElementById("myCheck");
+            var check = document.getElementById("check");
+
+            if (x.checked == true) {
+                 check.value ="CheckBox Checked"
+            }
+            else{
+                check.value ="CheckBox Unchecked"
+            }
+        }
+
+
+    </script>
+</body>
+</html>
